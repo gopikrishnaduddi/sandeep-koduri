@@ -1,4 +1,4 @@
-* {
+body, a, button, [data-cursor] {
   cursor: none !important;
 }
 
@@ -11,7 +11,7 @@
   top: 0;
   left: 0;
   pointer-events: none;
-  z-index: 99999;
+  z-index: 99999999999;
   box-shadow: 0 0 10px #00e5ff, 0 0 25px #00e5ff, 0 0 50px #00e5ffaa;
   transform: translate(-50%, -50%);
 }

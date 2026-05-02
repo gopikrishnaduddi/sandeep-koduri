@@ -52,23 +52,24 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3>DEVELOP</h3>
-              <h4>Full Stack Development</h4>
+              <h4>Backend & API Development</h4>
               <p>
-                Building scalable, performant web applications end-to-end — from
-                responsive frontends to secure RESTful APIs and optimized databases.
+                Building scalable, secure RESTful APIs and backend systems using
+                Node.js and Express.js — with JWT authentication, optimized
+                database queries, and CI/CD-ready deployments.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Angular</div>
                 <div className="what-tags">Node.js</div>
                 <div className="what-tags">Express.js</div>
-                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">RESTful APIs</div>
+                <div className="what-tags">JWT Auth</div>
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">MongoDB</div>
                 <div className="what-tags">MySQL</div>
-                <div className="what-tags">HTML5 / CSS3</div>
-                <div className="what-tags">REST APIs</div>
+                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">Git / GitHub</div>
+                <div className="what-tags">Postman</div>
+                <div className="what-tags">Linux</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -81,21 +82,23 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
-              <h4>UI/UX & Prototyping</h4>
+              <h3>DEPLOY</h3>
+              <h4>Cloud & Database Architecture</h4>
               <p>
-                Crafting clean, user-centered interfaces with a focus on usability,
-                design-to-code accuracy, and cross-platform consistency.
+                Deploying production-grade backend systems on AWS, managing
+                relational and NoSQL databases, and ensuring high availability,
+                security, and performance at scale.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Figma</div>
-                <div className="what-tags">Wireframing</div>
-                <div className="what-tags">UI Prototyping</div>
-                <div className="what-tags">Responsive Design</div>
-                <div className="what-tags">WordPress</div>
-                <div className="what-tags">Power BI</div>
-                <div className="what-tags">Tableau</div>
+                <div className="what-tags">AWS EC2</div>
+                <div className="what-tags">AWS S3</div>
+                <div className="what-tags">AWS RDS</div>
+                <div className="what-tags">AWS IAM</div>
+                <div className="what-tags">CI/CD</div>
+                <div className="what-tags">MySQL</div>
+                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">Linux</div>
               </div>
               <div className="what-arrow"></div>
             </div>

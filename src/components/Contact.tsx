@@ -10,29 +10,21 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:gopikrishnaduddi123@gmail.com" data-cursor="disable">
-                gopikrishnaduddi123@gmail.com
+              <a href="mailto:sandeepck987@gmail.com" data-cursor="disable">
+                sandeepck987@gmail.com
               </a>
             </p>
             <h4>Phone</h4>
             <p>
-              <a href="tel:+919182237394" data-cursor="disable">
-                +91 91822 37394
+              <a href="tel:+919949670839" data-cursor="disable">
+                +91 99496 70839
               </a>
             </p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/gopikrishna"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Github <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/gopikrishna"
+              href="https://www.linkedin.com/in/sandeepkoduri"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
@@ -42,10 +34,10 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>DM Gopi Krishna</span>
+              Designed and Developed <br /> by <span>Sandeep Koduri</span>
             </h2>
             <h5>
-              <MdCopyright /> 2025
+              <MdCopyright /> 2026
             </h5>
           </div>
         </div>

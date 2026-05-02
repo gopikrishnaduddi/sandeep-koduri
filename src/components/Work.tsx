@@ -8,39 +8,39 @@ gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
   {
-    name: "Dcode E-Commerce",
-    category: "Full Stack",
-    tools: "React.js, Node.js, Express.js, MongoDB",
-    image: "/images/placeholder.webp",
-  },
-  {
-    name: "Campus Management System",
-    category: "Full Stack",
-    tools: "Angular, Node.js, MongoDB, MySQL",
-    image: "/images/placeholder.webp",
-  },
-  {
-    name: "Hitachi Enterprise App",
-    category: "Full Stack",
-    tools: "React.js, Angular, Node.js, Express.js",
-    image: "/images/placeholder.webp",
-  },
-  {
-    name: "Sangeetha Mobiles Website",
-    category: "Frontend",
-    tools: "Angular, HTML5, CSS3, JavaScript",
-    image: "/images/placeholder.webp",
-  },
-  {
-    name: "Pai Mobiles Website",
-    category: "Frontend",
-    tools: "React.js, HTML5, CSS3, JavaScript",
-    image: "/images/placeholder.webp",
-  },
-  {
-    name: "RESTful API Services",
+    name: "RESTful API Platform",
     category: "Backend",
+    tools: "Node.js, Express.js, MySQL, JWT Auth",
+    image: "/images/placeholder.webp",
+  },
+  {
+    name: "AWS Cloud Deployment",
+    category: "Cloud & DevOps",
+    tools: "AWS EC2, S3, RDS, IAM, CI/CD",
+    image: "/images/placeholder.webp",
+  },
+  {
+    name: "E-Commerce Backend",
+    category: "Backend",
+    tools: "Node.js, Express.js, MongoDB, JWT",
+    image: "/images/placeholder.webp",
+  },
+  {
+    name: "User Auth System",
+    category: "Backend",
+    tools: "Node.js, JWT Authentication, MySQL",
+    image: "/images/placeholder.webp",
+  },
+  {
+    name: "Freelance Client Apps",
+    category: "Full Stack",
     tools: "Node.js, Express.js, MongoDB, MySQL",
+    image: "/images/placeholder.webp",
+  },
+  {
+    name: "Database Optimization",
+    category: "Database",
+    tools: "MySQL, MongoDB, Schema Design, Indexing",
     image: "/images/placeholder.webp",
   },
 ];

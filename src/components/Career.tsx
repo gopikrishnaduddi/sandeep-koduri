@@ -16,49 +16,67 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Frontend Developer Intern</h4>
-                <h5>Netzary Infodynamics</h5>
-              </div>
-              <h3>2024</h3>
-            </div>
-            <p>
-              Designed and developed responsive websites for Sangeetha Mobiles
-              and Pai Mobiles using Angular and React.js. Built reusable UI
-              components, integrated backend APIs, and ensured cross-browser
-              compatibility across desktop, tablet, and mobile devices.
-            </p>
-          </div>
-
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Full Stack Developer</h4>
-                <h5>Olga Technologies Pvt. Ltd.</h5>
-              </div>
-              <h3>2024</h3>
-            </div>
-            <p>
-              Developed and maintained full-stack web applications for Hitachi
-              using React.js, Angular, Node.js, Express.js, MongoDB, and MySQL.
-              Built secure RESTful APIs, optimized database performance, and
-              collaborated with client stakeholders to deliver enterprise-grade solutions.
-            </p>
-          </div>
-
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Full Stack Developer</h4>
-                <h5>Dalvkot Utility Enterprises Pvt. Ltd.</h5>
+                <h4>Backend Developer</h4>
+                <h5>TechNova Solutions Pvt. Ltd., Hyderabad</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Leading frontend architecture for Dcode (e-commerce platform) and
-              developing a Campus Management System deployed at Vydehi Medical
-              College and MVJ Medical College. Building scalable APIs with
-              Node.js and Express.js, and driving modular component-based
-              development in React and Angular.
+              Developing and maintaining scalable RESTful APIs using Node.js and
+              Express.js for high-traffic web applications. Deploying and managing
+              backend services on AWS EC2 and S3, implementing JWT-based
+              authentication, and optimizing MySQL/MongoDB database schemas for
+              performance and data integrity.
+            </p>
+          </div>
+
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Freelance Backend Developer</h4>
+                <h5>Independent Consultant</h5>
+              </div>
+              <h3>2022 – 2024</h3>
+            </div>
+            <p>
+              Architected and delivered backend systems for small-business web
+              applications covering user management, authentication, and data
+              operations. Developed CRUD-based web services with Node.js, MySQL,
+              and MongoDB, and configured CI/CD pipelines on AWS for automated
+              builds and deployments.
+            </p>
+          </div>
+
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Self-Learning – Backend &amp; Cloud Development</h4>
+                <h5>Independent Study</h5>
+              </div>
+              <h3>2018 – 2021</h3>
+            </div>
+            <p>
+              Acquired hands-on expertise in backend development using Node.js
+              and Express.js through structured self-study and personal projects.
+              Gained practical experience with AWS cloud services (EC2, S3, RDS,
+              IAM) and practiced API design, database modeling, and Linux
+              deployment workflows.
+            </p>
+          </div>
+
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Operations Supervisor / Executive</h4>
+                <h5>4G Identity Solutions &amp; Jio Money</h5>
+              </div>
+              <h3>2010 – 2017</h3>
+            </div>
+            <p>
+              Managed day-to-day team operations across multiple locations for
+              4G Identity Solutions. Later supported digital payment onboarding
+              initiatives and provided customer assistance to drive adoption of
+              mobile payment solutions at Jio Money.
             </p>
           </div>
         </div>

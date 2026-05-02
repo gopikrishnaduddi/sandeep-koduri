@@ -6,12 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Full Stack Developer with 1+ year of experience in end-to-end web
-          application development, delivering scalable and user-centric
-          solutions. Strong hands-on experience with the MERN stack (MongoDB,
-          Express.js, React.js, Node.js) along with practical experience in
-          Angular. Passionate about building clean, maintainable, and high-performance
-          applications that solve real-world problems.
+          Results-driven Backend Developer with 4+ years of hands-on experience
+          designing and deploying scalable RESTful APIs, managing relational and
+          NoSQL databases, and delivering cloud-hosted backend systems on AWS.
+          Proficient in Node.js and Express.js with a strong foundation in
+          secure authentication, performance optimization, and CI/CD workflows.
         </p>
       </div>
     </div>
